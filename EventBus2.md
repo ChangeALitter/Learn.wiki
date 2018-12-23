@@ -6,9 +6,4 @@
 
 ### 2. mainstay-EventBus
 
-
-                
-/mainstay/groupName/config
-/mainstay/groupName/provider/thrift://groupName:application:host
-
-/mainstay/groupName/queue/host:port
+![流程图](https://github.com/ChangeALitter/Learn/blob/master/mainstay-eventbus.png)
