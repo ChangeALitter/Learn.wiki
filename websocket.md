@@ -4,7 +4,7 @@ websocket通过ping-pong心跳机制维持连接，tcp通过发送keep-alive信�
 
 # 2. websocket原理
    下面根据图1讲述websocket建立连接，协议转换，发送信息，维持连接这四个主要过程。
-![图1](https://github.com/ChangeALitter/Learn/tree/dev/learn-sync/image/websocket协议.png "websocket协议")
+![图1](https://github.com/ChangeALitter/Learn/blob/dev/learn-sync/image/websocekt%E5%8D%8F%E8%AE%AE.png "websocket协议")
 * 2.1. 建立连接
 
 * 2.2 http--->websocket协议转换
